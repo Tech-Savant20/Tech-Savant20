@@ -65,37 +65,37 @@ practice: DSA in Java
 
 ## Tech stack
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" align="center">
+    <td width="1000" align="center">
       <h3>Languages</h3>
-      <img src="https://skillicons.dev/icons?i=ts,js,python,rust,java,bash&amp;theme=dark" alt="TypeScript, JavaScript, Python, Rust, Java and Bash" width="300" />
+      <img src="https://skillicons.dev/icons?i=ts,js,python,rust,java,bash&amp;theme=dark" alt="TypeScript, JavaScript, Python, Rust, Java and Bash" width="340" />
     </td>
-    <td width="50%" align="center">
+    <td width="1000" align="center">
       <h3>Backend and data</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,nextjs,express,postgres,prisma,flask&amp;theme=dark" alt="Node.js, Next.js, Express, PostgreSQL, Prisma and Flask" width="300" />
+      <img src="https://skillicons.dev/icons?i=nodejs,nextjs,express,postgres,prisma,flask&amp;theme=dark" alt="Node.js, Next.js, Express, PostgreSQL, Prisma and Flask" width="340" />
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
+    <td width="1000" align="center">
       <h3>Cloud and infrastructure</h3>
-      <img src="https://skillicons.dev/icons?i=docker,linux,aws,azure,cloudflare,git&amp;theme=dark" alt="Docker, Linux, AWS, Azure, Cloudflare and Git" width="300" />
+      <img src="https://skillicons.dev/icons?i=docker,linux,aws,azure,cloudflare,git&amp;theme=dark" alt="Docker, Linux, AWS, Azure, Cloudflare and Git" width="340" />
     </td>
-    <td width="50%" align="center">
+    <td width="1000" align="center">
       <h3>Machine learning</h3>
-      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&amp;theme=dark" alt="TensorFlow, PyTorch, OpenCV and scikit-learn" width="196" />
+      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&amp;theme=dark" alt="TensorFlow, PyTorch, OpenCV and scikit-learn" width="224" />
     </td>
   </tr>
 </table>
 
 ## Contributions
 
-An animated view of my GitHub contributions, updated daily.
+My GitHub contributions, chased down by a snake. Updated daily.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tech-Savant20/Tech-Savant20/main/assets/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tech-Savant20/Tech-Savant20/main/assets/github-snake.svg" />
-  <img alt="An animated snake eating my GitHub contribution squares" src="https://raw.githubusercontent.com/Tech-Savant20/Tech-Savant20/main/assets/github-snake.svg" width="100%" />
+  <img alt="An animated snake following my contribution graph in a violet terminal, with a contribution intensity legend" src="https://raw.githubusercontent.com/Tech-Savant20/Tech-Savant20/main/assets/github-snake.svg" width="100%" />
 </picture>
 
 <p align="center">

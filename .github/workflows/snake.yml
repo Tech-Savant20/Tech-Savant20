@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/snake.yml'
+      - '.github/scripts/style-snake.py'
 
 permissions:
   contents: write
@@ -34,6 +35,9 @@ jobs:
           outputs: |
             assets/github-snake.svg
             assets/github-snake-dark.svg?palette=github-dark
+
+      - name: Apply profile theme and terminal frame
+        run: python3 .github/scripts/style-snake.py
 
       - name: Save updated animations
         run: |
