@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
+  <title id="title">Abhyuday Tomar</title>
+  <desc id="desc">Backend, cloud and systems. Computer Science at VIT Bhopal, class of 2027. A terminal shows projects LastMile IQ, Glide and Jarvis.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#faf8ff"/>
+      <stop offset="1" stop-color="#eee7fc"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#a78bfa" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#7c3aed" opacity=".13"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="1118" height="358" rx="22"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace}
+    .name{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:750;letter-spacing:-3px}
+    .cursor{animation:blink 1.2s steps(2,end) infinite}
+    .signal{animation:pulse 3s ease-in-out infinite}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes pulse{50%{opacity:.35}}
+    @media(prefers-reduced-motion:reduce){.cursor,.signal{animation:none}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="360" fill="url(#background)"/>
+    <rect width="1120" height="360" fill="url(#grid)"/>
+    <ellipse cx="620" cy="150" rx="490" ry="330" fill="url(#glow)"/>
+    <path d="M583 49h67l35 35h38M615 300h48l30-30h30" fill="none" stroke="#7c3aed" stroke-opacity=".24"/>
+    <circle class="signal" cx="583" cy="49" r="4" fill="#7c3aed"/>
+    <circle cx="615" cy="300" r="3" fill="#7c3aed" opacity=".5"/>
+    <text x="52" y="52" font-size="15" letter-spacing="2.4" fill="#6d28d9">BACKEND / CLOUD / SYSTEMS</text>
+    <text class="name" x="48" y="144" font-size="78" fill="#241638">Abhyuday</text>
+    <text class="name" x="48" y="226" font-size="78" fill="#241638">Tomar<tspan fill="#7c3aed">.</tspan></text>
+    <text x="53" y="267" font-size="18" fill="#635271">APIs, mouse wheels and a homelab.</text>
+    <path d="M52 294h562" stroke="#7c3aed" stroke-opacity=".2"/>
+    <text x="53" y="324" font-size="14" letter-spacing=".7" fill="#6c5b7a">VIT BHOPAL · COMPUTER SCIENCE · 2027</text>
+    <rect x="710" y="64" width="360" height="233" rx="13" fill="#fff" stroke="#7c3aed" stroke-opacity=".25"/>
+    <path d="M710 104h360" stroke="#7c3aed" stroke-opacity=".15"/>
+    <circle cx="731" cy="84" r="4" fill="#d45d57"/>
+    <circle cx="747" cy="84" r="4" fill="#b78a25"/>
+    <circle cx="763" cy="84" r="4" fill="#3f9561"/>
+    <text x="792" y="89" font-size="12" fill="#6c5b7a">~/tech-savant20</text>
+    <text x="733" y="139" font-size="16" fill="#6d28d9">$ ls projects/</text>
+    <text x="733" y="172" font-size="16" fill="#332143">lastmile-iq</text>
+    <text x="733" y="199" font-size="16" fill="#332143">glide</text>
+    <text x="733" y="226" font-size="16" fill="#332143">jarvis-homelab</text>
+    <text x="733" y="269" font-size="16" fill="#6d28d9">$</text>
+    <rect class="cursor" x="753" y="255" width="9" height="18" rx="1" fill="#7c3aed"/>
+    <text x="1069" y="324" text-anchor="end" font-size="14" fill="#6d28d9">abhyudaytomar.com ↗</text>
+  </g>
+  <rect x=".5" y=".5" width="1119" height="359" rx="22" fill="none" stroke="#7c3aed" stroke-opacity=".25"/>
+</svg>
